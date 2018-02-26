@@ -1,4 +1,4 @@
-_Note: Careful to first make sure the `coverage` folder is deleted before these steps.
+_Note: Careful to first make sure the `coverage` folder is deleted before these steps._
 
 ## Create a file for branch logs
 
@@ -61,6 +61,6 @@ else:
     x = 3
 ```
 
-### Run tox
+## Run tests
 
 From the root of the project, run `tox tests/test_util_example.py`, where `tests/test_util_example.py` is the code that is testing your function for which you want to measure the branch coverage.
