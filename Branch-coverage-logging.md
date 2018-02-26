@@ -63,4 +63,4 @@ else:
 
 ## Run tests
 
-From the root of the project, run `tox tests/test_util_example.py`, where `tests/test_util_example.py` is the code that is testing your function for which you want to measure the branch coverage.
+From the root of the project, run `tox tests/test_util_example.py`, where `tests/test_util_example.py` is the code that is testing your function for which you want to log branch coverage.
