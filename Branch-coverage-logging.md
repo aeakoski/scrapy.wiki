@@ -29,7 +29,7 @@ if not os.path.exists('coverage'):
 os.chdir('coverage')
 
 # This is the file to write to
-f = open(filename, "a")
+log = open(filename, "a")
 
 # Return to original working directory
 os.chdir(owd)
@@ -49,15 +49,15 @@ else:
     x = 3
 ```
 
-We need to log which branch is taken. You can do so by calling `f.write` on the file generated in the previous section.
+We need to log which branch is taken. You can do so by calling `write` on the file generated in the previous section.
 
 ```
 x = 0
 if condition:
-    f.write('if_condition')
+    log.write('if_condition')
     x = 2
 else:
-    f.write('else_condition')
+    log.write('else_condition')
     x = 3
 ```
 
