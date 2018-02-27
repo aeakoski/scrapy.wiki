@@ -10,6 +10,7 @@ We should prefix the pull request commit message with one of the following:
 * Setup:
 * Tools:
 * Remove:
+* Cov:
 
 # Commit messages
 
